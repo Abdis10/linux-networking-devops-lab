@@ -1,0 +1,11 @@
+# IDE settings
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor temporary and backup files
+*.swp
+*~
