@@ -54,22 +54,76 @@ cat /etc/os-release
 
 
 
+### Terminal output
+![img_1.png](img_1.png)
+
 ### Observations
 
+After executing the commands, I identified the following
+components of my Linux environment:
+
+| Component | Resutl |
+|-----------|--------------------|
+| Kernel release | 7.0.0-48-generic |
+| Default login shell | /bin/bash |
+| Linux distribution | Ubuntu 26.04.1 TLS |
+
+One interesting observation was that the Linux kernel 
+and the Linux distribution have separate version numbers. 
+This helped med understand that Ubuntu is a Linux distro 
+that includes the Linux kernel, system utilities, 
+libararies and various applications.
+
+I also observed that my configured login shell is Bash (Bourne Again Shell). 
+The shell is at it's core a program like other programs.
+It means that its an executable binary just like other programs in user space.
+But the shell have a distinctive role: to make it easy for 
+users to interact with the operating system through commands in the CLI. 
+
+
+When I executed the `cat /etc/os-release` command, the cat program
+requested access to the file through system calls handled by the kernel.
+
+This gave me a practical example of how user space and kernel space work together.
+
+
 ## Challenges and troubleshooting
+
+Initially, I found it difficult to distinguish between Linux, the operating system and Bash,
+as those terms are often used together. I thought that Linux (the kernel) and OS the same thing.
 
 
 ### Root cause
 
+My confusion came from having an incomplete understanding of the different components
+that make up of an operating system and their individual responsibilies.
 
 ### Solution
+
+Running the shell commands give a better understanding of the difference between 
+the kernel and OS, and what Bash is. I investigated the purpose of each component
+and orginazed the according to their responsibilities.
+
+|Component|Responsibility|
+|-----------------|-----------------|
+|Linux kernel| Manages the hardware and system resources|
+|Ubuntu| Provides a complete Linux-based operating system |
+|Bash| Interprets and executes shell commands|
+|Terminal emulator | Provides a graphical interface to a terminal session |
+
 
 
 ## Key takeaways
 - What I learned
+    - The difference between user space and kernel space
+    - The main responsibilities of the Linux kernel
+    - THe difference between a kernel and a Linux distro
+    - How applications request kernel services through system calls
+    - The purpose of hardware abstraction
+    - Understanding Bash
+
 - What I can now do independently
 - What I need to investigate further
 
 
-## References
 
