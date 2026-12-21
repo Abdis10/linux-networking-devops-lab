@@ -12,4 +12,28 @@ Every session consists of:
   - Solution
   - Lastly, key takeaways
 
-
+Structure of the repo:
+linux-networking-devops-lab/
+├── README.md
+├── docs/
+│   ├── week-01/
+│   │   ├── day-01-linux-fundamentals.md
+│   │   ├── day-02-system-administration.md
+│   │   ├── day-03-network-fundamentals.md
+│   │   ├── day-04-subnetting.md
+│   │   ├── day-05-network-protocols.md
+│   │   ├── day-06-routing.md
+│   │   └── day-07-firewall-nat.md
+│   └── week-02/
+│       ├── day-08-linux-router.md
+│       ├── day-09-troubleshooting.md
+│       ├── day-10-bash-scripting.md
+│       ├── day-11-docker.md
+│       ├── day-12-docker-compose.md
+│       ├── day-13-nginx-https.md
+│       └── day-14-monitoring-backup.md
+├── scripts/
+├── configurations/
+├── diagrams/
+├── screenshots/
+└── .gitignore
