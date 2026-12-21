@@ -13,6 +13,7 @@ Every session consists of:
   - Lastly, key takeaways
 
 Structure of the repo:
+```text
 linux-networking-devops-lab/
 ├── README.md
 ├── docs/
@@ -37,3 +38,4 @@ linux-networking-devops-lab/
 ├── diagrams/
 ├── screenshots/
 └── .gitignore
+```
