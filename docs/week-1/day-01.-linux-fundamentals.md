@@ -31,6 +31,40 @@ This distinction is important for several reasons:
 
 The kernel manages the hardware resources, memory and processes. The shell interprets user commands.
 
+
+### Directory Structure in Linux's Distributions
+Linux based operating systems use a standard called Filesystem Hierarchy Standard or FHS.
+The purpose of FHS is to help users, developers and systemadministrators know where to locate 
+programs, configuration files, logs and other system resources, regardless of the Linux distribution. 
+Although most Linux distribution follow FHS to some extent, and share similar directory structure,
+the content of individual directories may differ. For example, both Ubuntu and Fedora
+have the /etc directory, but since they have different package manager (apt for Ubuntu and dnf for Fedora),
+their package configuration files can be found respectively /etc/apt and etc/dnf. 
+
+The following are directories I found in my Ubuntu:
+| Catalog| Purpose and what it contains|
+|--------------------|---------------------------------------------------------------------|
+| `/` | Root directory of the entire filesystem hierarchy |
+| `/etc` | System-wide and service configuration files |
+| `/var` | Variable data, including logs, databases and caches |
+| `/usr` | User-space programs, libraries and shared resources |
+| `/home` | Users' personal files and configuration files |
+| `/bin` | Essential executable commands such as ls, cp and cat |
+| `/sbin` | System administration commands |
+| `/proc` | Virtual filesystem containing process and kernel information |
+| `/dev` | Device files representing physical and virtual devices |
+| `/sys` | Virtual filesystem exposing devices, drivers and kernel information |
+| `/boot` | Linux kernel, initial RAM filesystem and bootloader-related files |
+| `/root` | Home directory of the root user |
+| `/tmp` | Temporary files created by applications and users |
+| `/lib` | Essential shared libraries and kernel modules |
+| `/opt` | Additional software packages |
+| `/mnt` | Temporary mount points for filesystems |
+| `/media` | Mount points for removable storage devices |
+| `/run` | Runtime data created since the system was booted |
+| `/srv` | Data provided by services running on the system |
+
+
 ![img.png](img.png)
 
 
@@ -40,6 +74,8 @@ The objective of this exercise was to investigate my Linux environment
 and identify its main components.
 
 I executed the following commands in the terminal
+
+Exercise session1:
 
 ```bash
 uname -r
